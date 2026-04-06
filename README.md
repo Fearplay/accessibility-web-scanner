@@ -69,3 +69,7 @@ This tool is designed for legitimate accessibility testing, not for flooding web
 This project is licensed under the **GNU General Public License v3.0** — see the [LICENSE](LICENSE) file for details.
 
 GPL v3 is required by PyQt6's licensing terms and is compatible with Playwright's Apache 2.0 and axe-core's MPL 2.0 licenses.
+
+---
+
+Made with [Cursor](https://cursor.com)
